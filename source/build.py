@@ -5,6 +5,7 @@ S=Path(__file__).resolve().parent;R=S.parent;OUT=R/'site';PV=R/'preview'   # run
 SITE='https://www.rangshalakathak.com';DATE='2026-12-25'
 EMAIL='hello@rangshalakathak.com';WHATSAPP='';INSTAGRAM=''   # WHATSAPP: digits with country code; INSTAGRAM: handle
 SLUG=dict(home='',children='online-kathak-classes-for-children',adults='online-kathak-classes-for-adults',exam='gandharva-mahavidyalaya-kathak-exam-from-abroad',teacher='aaradhya-singh',fees='fees-and-class-times',trial='free-trial',thanks='free-trial/thank-you',policies='policies',privacy='privacy')
+GSV='<meta name="google-site-verification" content="h-logbO0_Vf8nX8i3OFxdiI6KKXDt4Gsjcp6bj1T67U">'   # Google Search Console ownership: keep
 IMG={}
 WS=dict(hero=(480,734),doorway=(480,723),chakkar=(480,734),arch=(480,734),red=(700,1200),garden=(480,720))
 for n,ws in WS.items():
@@ -150,7 +151,7 @@ def page(k):
     p=P[k];e=html.escape;rob='<meta name="robots" content="noindex">' if p.get('noindex') else f'<link rel="canonical" href="{url(k)}">'
     h=f'''<!DOCTYPE html>
 <html lang="en" class="no-js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(p['t'])}</title><meta name="description" content="{e(p['d'])}">{rob}
+<title>{e(p['t'])}</title><meta name="description" content="{e(p['d'])}">{rob}{GSV if k=='home' else ''}
 <meta property="og:title" content="{e(p['t'])}"><meta property="og:description" content="{e(p['d'])}"><meta property="og:type" content="website"><meta property="og:site_name" content="Rangshala Kathak"><meta property="og:url" content="{url(k) if k in SLUG else SITE}"><meta property="og:image" content="{SITE}/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#DDEAE3">
 <link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png"><link rel="apple-touch-icon" href="/img/icon-192.png">
 <link rel="preload" href="/fonts/gotu-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/hind-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
