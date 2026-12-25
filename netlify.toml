@@ -1,0 +1,5 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# The finished pages are in "site". There is nothing to build.
+[build]
+  publish = "site"
