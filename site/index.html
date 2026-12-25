@@ -16,6 +16,8 @@ a{color:inherit}a:hover{color:#e0566a}
 @keyframes s1-breath{from{opacity:0}to{opacity:.62}}
 .s1-glow{animation:s1-breath 5.5s ease-in-out infinite alternate}
 @media (prefers-reduced-motion:reduce){.s1-glow{animation:none}}
+@media (min-width:1760px){.s1-lane{padding-right:64px!important}}
+@media (min-width:1441px) and (max-width:1759px){.s1-hero-copy h1{font-size:106px!important}}
 @media (max-width:900px){.s1-links{display:none!important}.s1-short{display:inline-flex!important}}
 @media (max-width:760px){
 .s1-lane{padding-right:20px!important}
@@ -84,7 +86,7 @@ a{color:inherit}a:hover{color:#e0566a}
 
 <main id="main">
 <section id="top" class="s1-hero" style="position: relative">
-<video class="s1-hero-img" data-ref="heroRef" poster="/img/stage-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Kathak dancers spinning together on stage under chandeliers" style="display: block; width: 100%; height: clamp(520px, 52vw, 960px); object-fit: cover; object-position: 50% 60%; -webkit-mask-image: linear-gradient(180deg, #000 66%, transparent 99%); mask-image: linear-gradient(180deg, #000 66%, transparent 99%)"><source media="(max-width:760px)" src="/img/stage-phone.mp4" type="video/mp4"><source src="/img/stage.mp4" type="video/mp4"></video>
+<video class="s1-hero-img" data-ref="heroRef" poster="/img/stage-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Kathak dancers spinning together on stage under chandeliers" style="display: block; width: 100%; height: clamp(400px, min(52vw, 78vh), 960px); object-fit: cover; object-position: 50% 60%; -webkit-mask-image: linear-gradient(180deg, #000 66%, transparent 99%); mask-image: linear-gradient(180deg, #000 66%, transparent 99%)"><source media="(max-width:760px)" src="/img/stage-phone.mp4" type="video/mp4"><source src="/img/stage.mp4" type="video/mp4"></video>
 <div class="s1-hero-copy s1-lane" style="position: relative; z-index: 3; box-sizing: border-box; max-width: 1440px; margin: -146px auto 0; padding: 0 clamp(20px, 4.5vw, 64px) 76px">
 <h1 style="margin: 0; font-family: Bellefair, Georgia, serif; font-weight: 400; font-size: clamp(54px, 7.3vw, 116px); line-height: .96; letter-spacing: -.012em">Kathak, taught live from India</h1>
 <div class="s1-two-lines" style="margin-top: 22px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 14px 34px; font-family: Bellefair, Georgia, serif; font-size: clamp(26px, 2.55vw, 38px); line-height: 1.2">
