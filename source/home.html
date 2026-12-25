@@ -1,0 +1,185 @@
+<div style="position: relative; z-index: 0; background: #140a10; color: #f3f2f0; font-family: 'Alegreya Sans', 'Gill Sans', Optima, sans-serif; font-size: 20px; line-height: 1.5; overflow: hidden">
+
+<header style="position: absolute; z-index: 4; top: 0; left: 0; right: 0; box-sizing: border-box; padding: 26px clamp(20px, 4.5vw, 64px); display: flex; align-items: center; justify-content: space-between; gap: 40px; white-space: nowrap">
+<a href="#top" style="display: flex; align-items: baseline; gap: 14px; text-decoration: none"><span lang="hi" style="font-family: 'Tiro Devanagari Hindi', serif; font-size: 34px; line-height: 1.2">रंगशाला</span><span style="font-family: Bellefair, Georgia, serif; font-size: 22px">Rangshala</span></a>
+<nav class="s1-links" style="display: flex; align-items: center; gap: clamp(32px, 3.6vw, 54px); font-size: 19px">
+<a href="#classes" style="text-decoration: none">Classes</a>
+<a href="#exams" style="text-decoration: none">Exams</a>
+<a href="#fees" style="text-decoration: none">Fees</a>
+<a class="s1-try" href="{trial}" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; border: 1px solid #f3f2f0; text-decoration: none">Free first class</a>
+</nav>
+<button class="s1-short" type="button" data-onclick="openMenu" style="min-height: 44px; align-items: center; padding: 0; background: none; border: 0; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 6px; cursor: pointer">Menu</button>
+</header>
+<div id="menu" hidden>
+<div class="s1-panel" style="position: absolute; z-index: 6; top: 0; left: 0; right: 0; box-sizing: border-box; min-height: 560px; padding: 26px clamp(20px, 4.5vw, 64px) 48px; background: #a01226; color: #ffffff">
+<div style="display: flex; justify-content: flex-end"><button type="button" data-onclick="closeMenu" style="min-height: 44px; padding: 0; background: none; border: 0; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 6px; cursor: pointer">Close</button></div>
+<nav aria-label="Menu" style="margin-top: 26px; display: flex; flex-direction: column; gap: 14px; font-family: Bellefair, Georgia, serif; font-size: 40px; line-height: 1.15">
+<a href="#classes" data-onclick="closeMenu" style="text-decoration: none">Classes</a>
+<a href="#exams" data-onclick="closeMenu" style="text-decoration: none">Exams</a>
+<a href="#wellbeing" data-onclick="closeMenu" style="text-decoration: none">Mental wellbeing</a>
+<a href="#teacher" data-onclick="closeMenu" style="text-decoration: none">Teacher</a>
+<a href="#fees" data-onclick="closeMenu" style="text-decoration: none">Times and fees</a>
+<a href="#questions" data-onclick="closeMenu" style="text-decoration: none">Questions</a>
+<a href="{trial}" data-onclick="closeMenu" style="text-decoration: none">Free first class</a>
+</nav>
+</div>
+</div>
+
+
+<main id="main">
+<section id="top" class="s1-hero" style="position: relative">
+<video class="s1-hero-img" data-ref="heroRef" poster="/img/stage-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Kathak dancers spinning together on stage under chandeliers" style="display: block; width: 100%; height: clamp(520px, 52vw, 960px); object-fit: cover; object-position: 50% 60%; -webkit-mask-image: linear-gradient(180deg, #000 66%, transparent 99%); mask-image: linear-gradient(180deg, #000 66%, transparent 99%)"><source media="(max-width:760px)" src="/img/stage-phone.mp4" type="video/mp4"><source src="/img/stage.mp4" type="video/mp4"></video>
+<div class="s1-hero-copy s1-lane" style="position: relative; z-index: 3; box-sizing: border-box; max-width: 1440px; margin: -146px auto 0; padding: 0 clamp(20px, 4.5vw, 64px) 76px">
+<h1 style="margin: 0; font-family: Bellefair, Georgia, serif; font-weight: 400; font-size: clamp(54px, 7.3vw, 116px); line-height: .96; letter-spacing: -.012em">Kathak, taught live from India</h1>
+<div class="s1-two-lines" style="margin-top: 22px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 14px 34px; font-family: Bellefair, Georgia, serif; font-size: clamp(26px, 2.55vw, 38px); line-height: 1.2">
+<a href="#exams" class="s1-hook" style="text-decoration: underline; text-decoration-color: #d8203c; text-decoration-thickness: 2px; text-underline-offset: 9px">Earn a recognised Kathak qualification from home</a>
+<span class="s1-bar" aria-hidden="true" style="align-self: center; width: 1px; height: 34px; background: #a3949b"></span>
+<a href="#wellbeing" class="s1-hook" style="text-decoration: underline; text-decoration-color: #d8203c; text-decoration-thickness: 2px; text-underline-offset: 9px">Project Mental Wellbeing</a>
+</div>
+<div style="margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 48px">
+<p style="margin: 0; max-width: 430px; font-size: 22px; line-height: 1.45; color: #dcd6d8">Online classes with Guru Aaradhya Singh Ji, for children and adults living abroad.</p>
+<div class="s1-hero-act" style="display: flex; align-items: center; gap: 28px">
+<button type="button" data-onclick="toggleHero" style="min-height: 44px; padding: 0 8px; border: 0; background: none; color: #dcd6d8; font: inherit; font-size: 17px; cursor: pointer">Pause</button>
+<a class="cta" href="{trial}" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 30px; background: #ab1429; color: #ffffff; font-size: 20px; font-weight: 500; text-decoration: none">Book a free first class</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="teacher" style="position: relative; background: linear-gradient(180deg, #140a10, #1d0b0f)">
+<div class="s1-turn-wrap" style="max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 0 clamp(20px, 4.5vw, 64px) 78px">
+<img class="s1-turn" @@PIC:spin:(max-width:760px) 100vw, 52vw@@ alt="Aaradhya Singh in red, turning on the ball of her foot under tall sandstone arches, her skirt lifting" style="position: absolute; z-index: 1; left: 0; top: -70px; width: 52%; height: calc(100% + 110px); object-fit: cover; object-position: 50% 100%; -webkit-mask-image: linear-gradient(90deg, #000 62%, transparent 98%), linear-gradient(180deg, transparent 0, #000 20%, #000 84%, transparent 100%); mask-image: linear-gradient(90deg, #000 62%, transparent 98%), linear-gradient(180deg, transparent 0, #000 20%, #000 84%, transparent 100%); -webkit-mask-composite: source-in; mask-composite: intersect">
+<div class="s1-turn-copy" style="position: relative; z-index: 3; margin-left: 53%; padding-top: 150px; max-width: 540px; padding-right: 60px; min-height: 700px">
+<h2 style="margin: 0; font-family: Bellefair, Georgia, serif; font-weight: 400; font-size: clamp(42px, 5vw, 72px); line-height: 1; letter-spacing: -.008em">The teacher you meet is the teacher you keep</h2>
+<p style="margin: 32px 0 0; font-size: 22px">Aaradhya Ji began learning Kathak at the age of eight and still trains every day. She teaches every Rangshala class herself, with four to six students in a batch, so each one is watched and corrected by name.</p>
+<dl style="margin: 44px 0 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px">
+<div><dt style="font-weight: 700">Registered Teacher of Kathak</dt><dd style="margin: 0; color: #cbbfc3">Akhil Bharatiya Gandharva Mahavidyalaya Mandal</dd></div>
+<div><dt style="font-weight: 700">Prabhakar in Kathak</dt><dd style="margin: 0; color: #cbbfc3">Prayag Sangeet Samiti</dd></div>
+<div><dt style="font-weight: 700">Teaching since 2020</dt><dd style="margin: 0; color: #cbbfc3">And online, with international students, since 2023</dd></div>
+</dl>
+<a href="{teacher}" style="display: inline-block; margin-top: 36px; padding: 8px 0; font-weight: 500; text-underline-offset: 6px; text-decoration-thickness: 1px">Read her story</a>
+</div>
+</div>
+</section>
+
+<section id="classes" style="position: relative; background: linear-gradient(180deg, #1d0b0f, #17090c)">
+<div class="s1-pad s1-cards s1-lane" style="position: relative; z-index: 3; max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 130px clamp(20px, 4.5vw, 64px) 140px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 3vw, 44px); align-items: start">
+<div class="s1-card " style="min-width: 0">
+<img @@PIC:gateway:(max-width:760px) 100vw, 26vw@@ alt="Aaradhya smiling mid-chakkar in red, framed by a great stone gateway" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 100%">
+<h2 style="margin: 30px 0 0; font-family: Bellefair, Georgia, serif; font-weight: 400; font-size: clamp(48px, 5.2vw, 76px); line-height: 1"><a href="{children}" style="text-decoration: none">Children</a></h2>
+<p style="margin: 14px 0 0; max-width: 400px">Ages 6 to 14. A weekly class that lets a child abroad grow up inside an Indian classical art, with a short practice task after each lesson and an online recital once a year.</p>
+</div>
+<div class="s1-card s1-two" style="min-width: 0; margin-top: 90px">
+<img @@PIC:court:(max-width:760px) 100vw, 26vw@@ alt="Aaradhya in red in a fort courtyard, one hand raised, the other drawing out her skirt" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 85% 100%">
+<h2 style="margin: 30px 0 0; font-family: Bellefair, Georgia, serif; font-weight: 400; font-size: clamp(48px, 5.2vw, 76px); line-height: 1"><a href="{adults}" style="text-decoration: none">Adults</a></h2>
+<p style="margin: 14px 0 0; max-width: 400px">For those starting now, and for those who danced once and stopped. Classes rebuild technique at your own pace, alone or in a small group.</p>
+</div>
+<div class="s1-card s1-thr" style="min-width: 0; margin-top: 180px">
+<img @@PIC:stance:(max-width:760px) 100vw, 26vw@@ alt="Aaradhya in a white anarkali and gauze dupatta, holding a Kathak stance with one hand raised" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 62%">
+<h2 style="margin: 30px 0 0; font-family: Bellefair, Georgia, serif; font-weight: 400; font-size: clamp(48px, 5.2vw, 76px); line-height: 1"><a href="{exam}" style="text-decoration: none">Exams</a></h2>
+<p style="margin: 14px 0 0; max-width: 400px">Seven levels, sat online from the country you live in. Always optional, for children and adults alike.</p>
+</div>
+</div>
+</section>
+
+<section id="exams" style="position: relative; overflow: hidden; background: linear-gradient(180deg, #17090c 0, #4d0a18 9%, #94132a 20%, #ab1a31 34%, #a3172d 62%, #5a0b19 86%, #110a08 100%); color: #ffffff">
+<img class="s1-duo" @@PIC:veil:(max-width:760px) 215vw, 112vw@@ alt="Aaradhya in a white anarkali and veil, arms curved overhead in a Kathak stance" style="position: absolute; z-index: 1; right: -34%; bottom: 184px; width: 112%; height: auto; clip-path: inset(0 0 0 3%); mix-blend-mode: multiply; filter: grayscale(1) contrast(1.25) brightness(1.16); -webkit-mask-image: linear-gradient(90deg, transparent 8%, #000 36%), linear-gradient(180deg, transparent 0, #000 12%, #000 86%, transparent 99%); mask-image: linear-gradient(90deg, transparent 8%, #000 36%), linear-gradient(180deg, transparent 0, #000 12%, #000 86%, transparent 99%); -webkit-mask-composite: source-in; mask-composite: intersect">
+<div class="s1-ex" style="position: relative; z-index: 3; max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 100px clamp(20px, 4.5vw, 64px) 40px">
+<div style="max-width: 560px">
+<h2 class="s1-exh" style="margin: 0; width: min(860px, 88vw); font-family: Bellefair, Georgia, serif; font-weight: 400; font-size: clamp(46px, 5.9vw, 86px); line-height: .96; letter-spacing: -.01em">Learn at home.<br> Sit the Gandharva exams.</h2>
+<p style="margin: 32px 0 0; font-size: 22px; text-wrap: pretty">Rangshala prepares you for the exams of the Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Mumbai. You sit them online. The Mandal examines you and issues the certificate, up to the Visharad diploma.</p>
+<p style="margin: 20px 0 0; font-size: 22px; text-wrap: pretty">Banaras Hindu University accepts the Mandal's dance Visharad for entry to its master's in Kathak, together with a bachelor's degree in any subject.</p>
+<p style="margin: 44px 0 0; font-weight: 700">Aaradhya Singh Ji</p>
+<p style="margin: 6px 0 0; font-family: Bellefair, Georgia, serif; font-size: clamp(32px, 3.1vw, 44px); line-height: 1.08">Registered Teacher of the Mandal</p>
+<p style="margin: 12px 0 0; max-width: 480px">Every entry form needs a registered teacher's signature. She signs for the students she has prepared.</p>
+<a href="{exam}" class="s1-red" style="display: inline-block; margin-top: 28px; padding: 8px 0; font-weight: 500; text-underline-offset: 6px; text-decoration-thickness: 1px">How the exams work</a>
+</div>
+</div>
+<ol class="s1-stairs" data-ref="stairsRef" aria-label="The seven exam levels, first to last" style="position: relative; z-index: 3; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); align-items: end; font-family: Bellefair, Georgia, serif">
+<li class="s1-step" style="transform: translateY(calc(var(--t, 0) * 100%)); --w: 46%; min-height: 96px; box-sizing: border-box; padding: 18px 10px 18px clamp(12px, 1.3vw, 20px); background: linear-gradient(180deg, #8d0f21 0, #110a08 100%); color: #ffffff; font-size: clamp(20px, 1.55vw, 22px); line-height: 1.12">Prarambhik</li>
+<li class="s1-step" style="transform: translateY(calc(var(--t, 0) * 100%)); --w: 55%; min-height: 130px; box-sizing: border-box; padding: 18px 10px 18px clamp(12px, 1.3vw, 20px); background: linear-gradient(180deg, #820d1e 0, #110a08 100%); color: #ffffff; font-size: clamp(20px, 1.68vw, 24px); line-height: 1.12">Praveshika<br> Pratham</li>
+<li class="s1-step" style="transform: translateY(calc(var(--t, 0) * 100%)); --w: 64%; min-height: 164px; box-sizing: border-box; padding: 18px 10px 18px clamp(12px, 1.3vw, 20px); background: linear-gradient(180deg, #760b1a 0, #110a08 100%); color: #ffffff; font-size: clamp(20px, 1.81vw, 26px); line-height: 1.12">Praveshika<br> Poorna</li>
+<li class="s1-step" style="transform: translateY(calc(var(--t, 0) * 100%)); --w: 73%; min-height: 198px; box-sizing: border-box; padding: 18px 10px 18px clamp(12px, 1.3vw, 20px); background: linear-gradient(180deg, #690917 0, #110a08 100%); color: #ffffff; font-size: clamp(20px, 1.94vw, 28px); line-height: 1.12">Madhyama<br> Pratham</li>
+<li class="s1-step" style="transform: translateY(calc(var(--t, 0) * 100%)); --w: 82%; min-height: 232px; box-sizing: border-box; padding: 18px 10px 18px clamp(12px, 1.3vw, 20px); background: linear-gradient(180deg, #5a0713 0, #110a08 100%); color: #ffffff; font-size: clamp(20px, 2.07vw, 30px); line-height: 1.12">Madhyama<br> Poorna</li>
+<li class="s1-step" style="transform: translateY(calc(var(--t, 0) * 100%)); --w: 91%; min-height: 266px; box-sizing: border-box; padding: 18px 10px 18px clamp(12px, 1.3vw, 20px); background: linear-gradient(180deg, #460510 0, #110a08 100%); color: #ffffff; font-size: clamp(20px, 2.20vw, 32px); line-height: 1.12">Visharad<br> Pratham</li>
+<li class="s1-step" style="transform: translateY(calc(var(--t, 0) * 100%)); --w: 100%; min-height: 300px; box-sizing: border-box; padding: 18px 10px 18px clamp(12px, 1.3vw, 20px); background: linear-gradient(180deg, #ecca85 0, #a9782f 34%, #110a08 100%); color: #2a060c; font-size: clamp(20px, 2.33vw, 34px); line-height: 1.12">Visharad<br> Poorna</li>
+</ol>
+</section>
+
+<section id="wellbeing" style="position: relative; background: linear-gradient(180deg, #110a08, #160a0d); color: #f3f2f0">
+<div class="s1-hands-wrap" style="min-height: 940px; display: flex; align-items: center">
+<img class="s1-hands" @@PIC:doorway:(max-width:760px) 100vw, 54vw@@ alt="Aaradhya in a carved stone doorway, veiled, her fingers raised to her face in abhinaya" style="position: absolute; z-index: 1; left: 0; top: 0; width: 54%; height: calc(100% + 60px); object-fit: cover; object-position: 50% 80%; -webkit-mask-image: linear-gradient(90deg, #000 60%, transparent 98%), linear-gradient(180deg, transparent 0, #000 13%, #000 80%, transparent 100%); mask-image: linear-gradient(90deg, #000 60%, transparent 98%), linear-gradient(180deg, transparent 0, #000 13%, #000 80%, transparent 100%); -webkit-mask-composite: source-in; mask-composite: intersect">
+<div class="s1-glow" aria-hidden="true" style="position: absolute; z-index: 1; left: 0; top: 0; width: 50%; height: 100%; pointer-events: none; opacity: .3; background: radial-gradient(ellipse 46% 44% at 46% 42%, #fff3dc 0, #ffdca6 38%, transparent 100%); mix-blend-mode: screen"></div>
+<div class="s1-hands-copy s1-lane" style="position: relative; z-index: 3; margin-left: 55%; box-sizing: border-box; padding: 78px clamp(20px, 4.5vw, 64px) 78px 0; max-width: 800px">
+<h2 style="margin: 0; font-family: Bellefair, Georgia, serif; font-weight: 400; font-size: clamp(46px, 5.4vw, 78px); line-height: .98; letter-spacing: -.01em">Project Mental Wellbeing</h2>
+<p style="margin: 22px 0 0; font-size: 22px; max-width: 520px">Kathak as a practice for body and mind.</p>
+<p style="margin: 28px 0 0; font-family: Bellefair, Georgia, serif; font-size: clamp(25px, 2.1vw, 30px); line-height: 1.25; text-wrap: pretty">Where the hand goes, the eyes follow. Where the eyes go, the mind follows.</p>
+<p style="margin: 8px 0 0; font-size: 18px; color: #c9c1c4">Nandikeshvara, Abhinaya Darpana</p>
+<dl style="margin: 48px 0 0; display: flex; flex-direction: column; gap: 22px">
+<div class="s1-row" style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 6px 24px; align-items: baseline"><dt style="font-family: Bellefair, Georgia, serif; font-size: 30px; line-height: 1.1">Footwork</dt><dd style="margin: 0; color: #dcd6d8">Tatkar works the legs, the ankles and the heart, at a pace that grows with you.</dd></div>
+<div class="s1-row" style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 6px 24px; align-items: baseline"><dt style="font-family: Bellefair, Georgia, serif; font-size: 30px; line-height: 1.1">Turns</dt><dd style="margin: 0; color: #dcd6d8">Chakkars train balance, posture and a steady gaze.</dd></div>
+<div class="s1-row" style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 6px 24px; align-items: baseline"><dt style="font-family: Bellefair, Georgia, serif; font-size: 30px; line-height: 1.1">Rhythm</dt><dd style="margin: 0; color: #dcd6d8">Keeping the count while the feet and hands move takes your whole attention. The day waits outside.</dd></div>
+<div class="s1-row" style="display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 6px 24px; align-items: baseline"><dt style="font-family: Bellefair, Georgia, serif; font-size: 30px; line-height: 1.1">Expression</dt><dd style="margin: 0; color: #dcd6d8">Abhinaya gives feeling a form: joy, longing, anger, peace.</dd></div>
+</dl>
+<p style="margin: 48px 0 0; text-wrap: pretty">In a <a href="https://doi.org/10.3389/fpsyg.2023.1114377" style="text-underline-offset: 4px; text-decoration-thickness: 1px">2023 study of 441 women in the Delhi region</a>, Kathak dancers reported fewer signs of depression than active women who did not dance. A <a href="https://doi.org/10.1007/s40279-023-01990-2" style="text-underline-offset: 4px; text-decoration-thickness: 1px">2024 review of 27 studies</a> found that six weeks or more of regular dance can help mental wellbeing about as much as other exercise.</p>
+<p style="margin: 16px 0 0; font-size: 18px; color: #c9c1c4; text-wrap: pretty">Research shows a link, not a promise. Classes do not replace medical or mental health care.</p>
+</div>
+</div>
+</section>
+
+<section id="fees" style="position: relative; background: linear-gradient(180deg, #160a0d, #1a0b0f)">
+<div class="s1-pad s1-lane" style="position: relative; z-index: 3; max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 110px clamp(20px, 4.5vw, 64px) 116px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 80px 96px">
+<div>
+<h2 style="margin: 0 0 40px; font-family: Bellefair, Georgia, serif; font-weight: 400; font-size: clamp(42px, 4.6vw, 64px); line-height: 1">Your class time</h2>
+<div style="display: flex; flex-direction: column; gap: 30px">
+<div><p style="margin: 0; font-weight: 700">US and Canada, East. UK and Europe</p><p style="margin: 2px 0 0; font-size: 22px">Saturday, 9:00 AM Eastern, 2:00 PM UK, 3:00 PM Central Europe</p></div>
+<div><p style="margin: 0; font-weight: 700">US and Canada, West</p><p style="margin: 2px 0 0; font-size: 22px">Saturday, 5:30 PM Pacific, 6:30 PM Mountain</p></div>
+<div><p style="margin: 0; font-weight: 700">Australia and New Zealand</p><p style="margin: 2px 0 0; font-size: 22px">Sunday, 5:00 PM Sydney, 7:00 PM Auckland</p></div>
+</div>
+<p style="margin: 34px 0 0; max-width: 460px; font-size: 18px; color: #cbbfc3">Winter times, November to early March. They can move by an hour when clocks change. Private classes are on weekdays, by arrangement.</p>
+<a href="{fees}" style="display: inline-block; margin-top: 26px; padding: 8px 0; font-weight: 500; text-underline-offset: 6px; text-decoration-thickness: 1px">All fees and class times</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 48px">
+<div>
+<p style="margin: 0; font-family: Bellefair, Georgia, serif; font-size: clamp(64px, 7.4vw, 108px); line-height: .9">$40 <span style="font-size: .34em">a month</span></p>
+<p style="margin: 16px 0 0; max-width: 460px; font-size: 22px">Small batch, one live 60-minute class a week. Founding rate for the first five students, held for six months. Then $50.</p>
+</div>
+<div>
+<p style="margin: 0; font-family: Bellefair, Georgia, serif; font-size: clamp(64px, 7.4vw, 108px); line-height: .9">$18 <span style="font-size: .34em">a class</span></p>
+<p style="margin: 16px 0 0; max-width: 460px; font-size: 22px">Private, 45 minutes, at a time you choose. Founding rate. Standard rate $20.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="questions" style="position: relative; background: linear-gradient(180deg, #1a0b0f, #140a10)">
+<img class="s1-bw" @@PIC:chakkar:(max-width:760px) 100vw, 52vw@@ alt="Aaradhya mid-chakkar in a white anarkali, the skirt opening into a circle, in black and white" style="position: absolute; z-index: 1; left: 0; top: 0; width: 52%; height: 100%; object-fit: cover; object-position: 50% 45%; filter: brightness(.86) contrast(1.06) sepia(.16); -webkit-mask-image: linear-gradient(90deg, #000 56%, transparent 98%), linear-gradient(180deg, transparent 0, #000 24%, #000 78%, transparent 100%); mask-image: linear-gradient(90deg, #000 56%, transparent 98%), linear-gradient(180deg, transparent 0, #000 24%, #000 78%, transparent 100%); -webkit-mask-composite: source-in; mask-composite: intersect">
+<div class="s1-lane" style="max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 0 clamp(20px, 4.5vw, 64px)">
+<div class="s1-ask" style="position: relative; z-index: 3; margin-left: 54%; padding: 130px 0 140px; display: flex; flex-direction: column; gap: 34px">
+<h2 style="margin: 0 0 14px; font-family: Bellefair, Georgia, serif; font-weight: 400; font-size: clamp(42px, 5vw, 72px); line-height: 1">Parents usually ask</h2>
+<div><h3 style="margin: 0; font-size: 22px; font-weight: 700">Can Kathak really be learned online?</h3><p style="margin: 6px 0 0">Yes, for most of the foundation. Footwork, hands, posture and rhythm can all be corrected live on camera. The full body, feet included, must be in view.</p></div>
+<div><h3 style="margin: 0; font-size: 22px; font-weight: 700">What age can my child start?</h3><p style="margin: 6px 0 0">From 6. Adults can start at any age, with or without earlier training.</p></div>
+<div><h3 style="margin: 0; font-size: 22px; font-weight: 700">What do we need at home?</h3><p style="margin: 6px 0 0">A laptop or tablet with a camera, a steady connection, and about two metres by two metres of clear floor. Ghungroo come later.</p></div>
+<div><h3 style="margin: 0; font-size: 22px; font-weight: 700">How is Kathak different from Bollywood dance?</h3><p style="margin: 6px 0 0">Kathak is one of India's classical forms, with its own grammar of rhythm, footwork and storytelling, passed from teacher to student. Bollywood is a film style that borrows from many forms.</p></div>
+</div>
+</div>
+</section>
+
+<section id="trial" class="s1-end" style="position: relative; min-height: 860px; background: #140a10; color: #f3f2f0; display: flex; align-items: center">
+<img class="s1-end-img" @@PIC:red:(max-width:760px) 100vw, 66vw@@ alt="Aaradhya in red, turning, her movement drawn out by a long exposure" style="position: absolute; mix-blend-mode: screen; z-index: 1; top: 0; right: 0; width: 66%; height: 100%; object-fit: cover; object-position: 50% 45%; filter: contrast(1.22) brightness(.98); -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 40%), linear-gradient(180deg, transparent 0, #000 22%, #000 74%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 40%), linear-gradient(180deg, transparent 0, #000 22%, #000 74%, transparent 100%); -webkit-mask-composite: source-in; mask-composite: intersect">
+<div class="s1-end-copy" style="position: relative; z-index: 3; max-width: 1440px; width: 100%; margin: 0 auto; box-sizing: border-box; padding: 92px clamp(20px, 4.5vw, 64px)">
+<h2 style="margin: 0; max-width: 520px; font-family: Bellefair, Georgia, serif; font-weight: 400; font-size: clamp(54px, 7.4vw, 108px); line-height: .94; text-wrap: balance">Come for one class</h2>
+<p style="margin: 30px 0 0; max-width: 430px; font-size: 22px; line-height: 1.45; color: #d3d4cf">Thirty minutes, one-to-one with Aaradhya Ji, at an hour that suits you. It is free, and there is nothing to sign.</p>
+<a class="cta" href="{trial}" style="display: inline-flex; align-items: center; min-height: 56px; margin-top: 34px; padding: 0 30px; background: #ab1429; color: #ffffff; font-size: 20px; font-weight: 500; text-decoration: none">Book a free first class</a>
+</div>
+</section>
+
+</main>
+<footer style="position: relative; z-index: 3; background: none; color: #d3d4cf; font-size: 18px">
+<div class="s1-lane" style="max-width: 1440px; margin: 0 auto; box-sizing: border-box; padding: 40px clamp(20px, 4.5vw, 64px) 56px; display: flex; flex-wrap: wrap; gap: 20px 56px; justify-content: space-between">
+<p style="margin: 0"><span lang="hi" style="font-family: 'Tiro Devanagari Hindi', serif">रंगशाला</span> Rangshala Kathak, New Delhi</p>
+<p style="margin: 0; display: flex; flex-wrap: wrap; gap: 8px 28px"><a href="mailto:hello@rangshalakathak.com">hello@rangshalakathak.com</a><a href="https://www.instagram.com/aaradhyasingh__/">Instagram</a><a href="{policies}">Refunds</a><a href="{privacy}">Privacy</a></p>
+</div>
+</footer>
+<canvas data-ref="girlRef" role="img" aria-label="Drawing of a young Kathak student, dancing as you scroll" width="200" height="236" style="position: absolute; z-index: 5; right: 8px; bottom: 0; pointer-events: none"></canvas>
+</div>
