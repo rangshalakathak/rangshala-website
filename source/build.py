@@ -3,7 +3,7 @@ from pathlib import Path
 from PIL import Image
 S=Path(__file__).resolve().parent;R=S.parent;OUT=R/'site';PV=R/'preview'   # run: python3 build.py
 SITE='https://www.rangshalakathak.com';DATE='2026-12-25'
-EMAIL='hello@rangshalakathak.com';WHATSAPP='';INSTAGRAM=''   # WHATSAPP: digits with country code; INSTAGRAM: handle
+EMAIL='hello@rangshalakathak.com';WHATSAPP='';INSTAGRAM='aaradhyasingh__'   # WHATSAPP: digits with country code; INSTAGRAM: handle
 SLUG=dict(home='',children='online-kathak-classes-for-children',adults='online-kathak-classes-for-adults',exam='gandharva-mahavidyalaya-kathak-exam-from-abroad',teacher='aaradhya-singh',fees='fees-and-class-times',trial='free-trial',thanks='free-trial/thank-you',policies='policies',privacy='privacy')
 GSV='<meta name="google-site-verification" content="h-logbO0_Vf8nX8i3OFxdiI6KKXDt4Gsjcp6bj1T67U">'   # Google Search Console ownership: keep
 IMG={}
@@ -138,8 +138,8 @@ url=lambda k:SITE+'/'+(SLUG[k]+'/' if SLUG[k] else '')
 strip=lambda s:html.unescape(re.sub('<[^>]+>','',s))
 def ld(k):
     p=P[k];org={'@type':'EducationalOrganization','@id':SITE+'/#school','name':'Rangshala Kathak','alternateName':['Rangshala','रंगशाला'],'url':SITE+'/','logo':SITE+'/img/icon-512.png','image':SITE+'/img/share.jpg','email':EMAIL,'description':'Live online Kathak classes for children and adults outside India, taught by Aaradhya Singh from New Delhi.','founder':{'@id':SITE+'/#aaradhya'},'areaServed':['US','GB','CA','AU','NZ'],'knowsAbout':['Kathak','Indian classical dance','ABGMVM Kathak examinations']}
-    if INSTAGRAM: org['sameAs']=[f'https://www.instagram.com/{INSTAGRAM}/']
     per={'@type':'Person','@id':SITE+'/#aaradhya','name':'Aaradhya Singh','jobTitle':'Kathak teacher','url':url('teacher'),'image':SITE+'/img/hero-734.webp','worksFor':{'@id':SITE+'/#school'},'knowsLanguage':['en','hi'],'hasCredential':[{'@type':'EducationalOccupationalCredential','name':'Registered Teacher (Kathak)','identifier':'K/MII/130-14969','recognizedBy':{'@type':'Organization','name':'Akhil Bharatiya Gandharva Mahavidyalaya Mandal','url':'https://abgmvm.org/'}},{'@type':'EducationalOccupationalCredential','name':'Prabhakar in Kathak','recognizedBy':{'@type':'Organization','name':'Prayag Sangeet Samiti'}}]}
+    if INSTAGRAM: per['sameAs']=[f'https://www.instagram.com/{INSTAGRAM}/']
     g=[org,per,{'@type':'WebSite','@id':SITE+'/#site','name':'Rangshala Kathak','url':SITE+'/','publisher':{'@id':SITE+'/#school'}},{'@type':{'teacher':'ProfilePage'}.get(k,'WebPage'),'@id':url(k)+'#page','url':url(k),'name':p['t'],'description':p['d'],'dateModified':DATE,'inLanguage':'en','isPartOf':{'@id':SITE+'/#site'},**({'mainEntity':{'@id':SITE+'/#aaradhya'}} if k=='teacher' else {})}]
     if 'c' in p: g.append({'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Rangshala','item':SITE+'/'},{'@type':'ListItem','position':2,'name':p['c'],'item':url(k)}]})
     def course(n,d,price,work,aud):return {'@type':'Course','name':n,'description':d,'url':url(k),'provider':{'@id':SITE+'/#school'},'inLanguage':['en','hi'],'audience':{'@type':'EducationalAudience','educationalRole':'student','audienceType':aud},'offers':{'@type':'Offer','price':price,'priceCurrency':'USD','category':'Paid','url':url('fees')},'hasCourseInstance':{'@type':'CourseInstance','courseMode':'Online','courseWorkload':work,'instructor':{'@id':SITE+'/#aaradhya'}}}
